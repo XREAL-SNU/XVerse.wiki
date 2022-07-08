@@ -1,5 +1,5 @@
 #### 1. 프로젝트 XVerse
-- [소개](https://github.com/XREAL-SNU/Xscape/wiki/About-Xscape)
+- [소개](https://github.com/XREAL-SNU/XVerse/wiki/About-XVerse)
 
 #### 2. 협업환경
 - [팀구성](https://github.com/XREAL-SNU/XVerse/wiki/%ED%8C%80%EA%B5%AC%EC%84%B1)
